@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft Photo Function Builder"
+  short_description: "Turn building photos into Minecraft Java function datapacks."
+  default_prompt: "Turn this building image into executable Minecraft Java .mcfunction modules and a datapack."
